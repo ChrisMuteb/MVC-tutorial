@@ -1,0 +1,13 @@
+2025-08-11 00:06:34.172 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m58s129ms).
+2025-08-11 00:12:06.154 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m31s988ms).
+2025-08-11 00:22:13.376 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m7s221ms).
+2025-08-11 00:25:54.396 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m41s15ms).
+2025-08-11 00:28:13.995 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m19s605ms).
+2025-08-11 00:46:03.024 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m49s31ms).
+2025-08-11 01:11:10.503 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=25m7s477ms).
+2025-08-11 01:15:12.135 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m1s547ms).
+2025-08-11 01:20:09.635 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-11 01:20:09.722 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-11 01:20:09.774 [SpringApplicationShutdownHook] INFO  j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-11 01:20:09.840 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-11 01:20:09.877 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
